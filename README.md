@@ -120,6 +120,4 @@ Yusha'u, A. (2026). dengue-diffusion-thailand: MATLAB code for "Human diffusion 
 forcing in a dengue metapopulation model". Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
 ```
 
-## License
 
-*[Choose a license, e.g. MIT, and add a LICENSE file.]*
