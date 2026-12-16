@@ -1,0 +1,7 @@
+name,North,Central,NE interior,NE-Laos border,East-Cambodia border,South
+North,0.0,435.8,434.1,470.7,561.2,1154.0
+Central,435.8,0.0,313.6,453.5,159.5,722.1
+NE interior,434.1,313.6,0.0,143.3,291.6,923.4
+NE-Laos border,470.7,453.5,143.3,0.0,431.4,1052.9
+East-Cambodia border,561.2,159.5,291.6,431.4,0.0,640.9
+South,1154.0,722.1,923.4,1052.9,640.9,0.0
