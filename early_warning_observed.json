@@ -1,0 +1,96 @@
+{
+ "2003_2022": {
+  "q10": {
+   "border_minus_rest_mean_months": 1.071037438125368,
+   "sd": 0.5604194546799063,
+   "frac_years_border_earlier": 0.05,
+   "border_minus_central_mean": 1.3140657694086217,
+   "frac_earlier_than_central": 0.05
+  },
+  "q25": {
+   "border_minus_rest_mean_months": 0.15090904408188013,
+   "sd": 0.6274241405528727,
+   "frac_years_border_earlier": 0.45,
+   "border_minus_central_mean": 0.24267087619408984,
+   "frac_earlier_than_central": 0.45
+  },
+  "q50": {
+   "border_minus_rest_mean_months": -0.5981356671986766,
+   "sd": 0.5430915295277494,
+   "frac_years_border_earlier": 0.95,
+   "border_minus_central_mean": -0.9534084718673501,
+   "frac_earlier_than_central": 0.9
+  },
+  "peak_month": {
+   "border_mean": 6.6,
+   "rest_mean": 7.4,
+   "frac_border_peak_earlier": 0.45,
+   "frac_same": 0.45
+  },
+  "predict_JunDec_rest": {
+   "spearman_border_JanMay": [
+    0.4872180451127819,
+    0.02934199190370818
+   ],
+   "spearman_rest_JanMay": [
+    0.7774436090225564,
+    5.488285448149742e-05
+   ],
+   "loo_rmse_null": 0.741956292370412,
+   "loo_rmse_rest_only": 0.5520669623909087,
+   "loo_rmse_border_only": 0.6005190662982552,
+   "loo_rmse_rest_plus_border": 0.5711136605321006
+  },
+  "years": [
+   2003,
+   2022
+  ]
+ },
+ "1982_2018": {
+  "q10": {
+   "border_minus_rest_mean_months": 0.7252162264008911,
+   "sd": 0.6861177312838028,
+   "frac_years_border_earlier": 0.21621621621621623,
+   "border_minus_central_mean": 1.2768627481424901,
+   "frac_earlier_than_central": 0.13513513513513514
+  },
+  "q25": {
+   "border_minus_rest_mean_months": -0.10132693299692064,
+   "sd": 0.5111147897334519,
+   "frac_years_border_earlier": 0.5405405405405406,
+   "border_minus_central_mean": 0.09366597511318081,
+   "frac_earlier_than_central": 0.4594594594594595
+  },
+  "q50": {
+   "border_minus_rest_mean_months": -0.6807866439700591,
+   "sd": 0.5279811837632652,
+   "frac_years_border_earlier": 1.0,
+   "border_minus_central_mean": -0.9766105174395786,
+   "frac_earlier_than_central": 0.8918918918918919
+  },
+  "peak_month": {
+   "border_mean": 6.513513513513513,
+   "rest_mean": 7.378378378378378,
+   "frac_border_peak_earlier": 0.6216216216216216,
+   "frac_same": 0.35135135135135137
+  },
+  "predict_JunDec_rest": {
+   "spearman_border_JanMay": [
+    0.5749170222854434,
+    0.00019779636912483834
+   ],
+   "spearman_rest_JanMay": [
+    0.5915125651967756,
+    0.00011546857017587712
+   ],
+   "loo_rmse_null": 0.5835703436524214,
+   "loo_rmse_rest_only": 0.4582213158048824,
+   "loo_rmse_border_only": 0.48517211147683714,
+   "loo_rmse_rest_plus_border": 0.44719860230192016
+  },
+  "years": [
+   1982,
+   2018
+  ]
+ }
+}

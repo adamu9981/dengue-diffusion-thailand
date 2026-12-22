@@ -1,0 +1,252 @@
+{
+ "model": "H0",
+ "ubar": 0.05,
+ "W": 120,
+ "baseline_reported": 330267.27587613126,
+ "scenarios": {
+  "Year-round uniform": {
+   "reported": 280655.5835508019,
+   "averted_pct": 15.021679696760671,
+   "averted_by_patch_pct": [
+    -5.3,
+    41.5,
+    2.9,
+    -19.3,
+    -15.4,
+    39.6
+   ],
+   "effort_persondays": 11756071997.145
+  },
+  "Year-round border-only": {
+   "reported": 338496.8790953639,
+   "averted_pct": -2.4918009807060715,
+   "averted_by_patch_pct": [
+    -8.8,
+    -43.1,
+    -75.3,
+    98.8,
+    99.2,
+    -3.8
+   ],
+   "effort_persondays": 11756071997.144997
+  },
+  "Year-round burden-weighted": {
+   "reported": 255301.1879353014,
+   "averted_pct": 22.69861212920966,
+   "averted_by_patch_pct": [
+    -20.2,
+    76.3,
+    -18.0,
+    -44.2,
+    7.9,
+    46.5
+   ],
+   "effort_persondays": 11756071997.144999
+  },
+  "Calendar seasonal start 02/01": {
+   "reported": 294918.3125357724,
+   "averted_pct": 10.703138313229887,
+   "averted_by_patch_pct": [
+    -5.7,
+    29.7,
+    1.6,
+    -19.3,
+    -10.2,
+    33.1
+   ],
+   "effort_persondays": 11743202733.875
+  },
+  "Calendar seasonal start 03/01": {
+   "reported": 291485.2558619329,
+   "averted_pct": 11.742616615987057,
+   "averted_by_patch_pct": [
+    -3.0,
+    30.1,
+    5.9,
+    -18.4,
+    -8.6,
+    30.6
+   ],
+   "effort_persondays": 11743202733.875
+  },
+  "Calendar seasonal start 04/01": {
+   "reported": 285546.65210057865,
+   "averted_pct": 13.540737167168004,
+   "averted_by_patch_pct": [
+    2.1,
+    30.2,
+    11.0,
+    -13.6,
+    -6.7,
+    27.7
+   ],
+   "effort_persondays": 11743202733.875
+  },
+  "Calendar seasonal start 05/01": {
+   "reported": 286038.08175339014,
+   "averted_pct": 13.39193960570576,
+   "averted_by_patch_pct": [
+    3.2,
+    29.4,
+    11.4,
+    -10.2,
+    -7.3,
+    25.5
+   ],
+   "effort_persondays": 11743202733.875
+  },
+  "Calendar seasonal start 06/01": {
+   "reported": 286047.62522643333,
+   "averted_pct": 13.38904998455941,
+   "averted_by_patch_pct": [
+    4.8,
+    27.8,
+    12.4,
+    -9.7,
+    -4.9,
+    24.0
+   ],
+   "effort_persondays": 11743202733.875
+  },
+  "Calendar seasonal start 07/01": {
+   "reported": 288823.70951743575,
+   "averted_pct": 12.548493110240555,
+   "averted_by_patch_pct": [
+    3.8,
+    26.7,
+    9.8,
+    -9.9,
+    -3.5,
+    23.2
+   ],
+   "effort_persondays": 11743202733.875
+  },
+  "Calendar seasonal start 08/01": {
+   "reported": 292491.46466699766,
+   "averted_pct": 11.437951613256903,
+   "averted_by_patch_pct": [
+    0.2,
+    27.3,
+    5.9,
+    -11.7,
+    -3.4,
+    22.7
+   ],
+   "effort_persondays": 11743202733.875
+  },
+  "Calendar seasonal start 09/01": {
+   "reported": 295653.48831730854,
+   "averted_pct": 10.480538063300227,
+   "averted_by_patch_pct": [
+    -3.3,
+    28.3,
+    1.7,
+    -13.1,
+    -4.0,
+    22.7
+   ],
+   "effort_persondays": 11743202733.875
+  },
+  "Triggered by national (rest)": {
+   "reported": 297575.5934158799,
+   "averted_pct": 9.898553337907023,
+   "averted_by_patch_pct": [
+    -1.5,
+    23.8,
+    1.4,
+    -9.7,
+    -8.9,
+    29.2
+   ],
+   "effort_persondays": 11743202733.875,
+   "start_month_by_year": {
+    "2013": 5,
+    "2014": 9,
+    "2015": 7,
+    "2016": 9,
+    "2017": 8,
+    "2018": 7,
+    "2019": 7,
+    "2020": 8,
+    "2021": 9,
+    "2022": 9
+   }
+  },
+  "Triggered by NE-Laos border": {
+   "reported": 292538.11716022814,
+   "averted_pct": 11.42382593486303,
+   "averted_by_patch_pct": [
+    0.2,
+    22.4,
+    3.4,
+    -7.7,
+    -6.8,
+    35.5
+   ],
+   "effort_persondays": 11743202733.875,
+   "start_month_by_year": {
+    "2013": 4,
+    "2014": 9,
+    "2015": 7,
+    "2016": 7,
+    "2017": 9,
+    "2018": 6,
+    "2019": 5,
+    "2020": 7,
+    "2021": 9,
+    "2022": 9
+   }
+  },
+  "Triggered by Central": {
+   "reported": 298784.59150551306,
+   "averted_pct": 9.532486767603931,
+   "averted_by_patch_pct": [
+    -3.2,
+    29.1,
+    -0.2,
+    -11.7,
+    -10.6,
+    21.6
+   ],
+   "effort_persondays": 11743202733.875,
+   "start_month_by_year": {
+    "2013": 8,
+    "2014": 9,
+    "2015": 6,
+    "2016": 9,
+    "2017": 8,
+    "2018": 7,
+    "2019": 8,
+    "2020": 9,
+    "2021": 9,
+    "2022": 9
+   }
+  },
+  "Seasonal May, border-only": {
+   "reported": 335974.6759495982,
+   "averted_pct": -1.7281155265311599,
+   "averted_by_patch_pct": [
+    -6.8,
+    -33.4,
+    -57.6,
+    76.1,
+    78.0,
+    -3.0
+   ],
+   "effort_persondays": 11743202733.874998
+  },
+  "Seasonal May, burden-weighted": {
+   "reported": 275023.1352829233,
+   "averted_pct": 16.727100935645712,
+   "averted_by_patch_pct": [
+    -6.7,
+    45.1,
+    2.7,
+    -33.2,
+    11.0,
+    31.0
+   ],
+   "effort_persondays": 11743202733.874996
+  }
+ }
+}
