@@ -31,7 +31,7 @@ The model is a climate-driven dengue metapopulation model for six regions (patch
 ## Quick start
 
 1. Download the repository (or unzip ESM_3.zip).
-2. Open MATLAB in the folder that holds the code and data (`ESM_3/Patch_model_v3_revise` in the repository); keep its files together.
+2. Open MATLAB in the main folder of the repository (the one that holds the code and data); keep its files together.
 3. Run:
 
 ```matlab
@@ -134,5 +134,3 @@ Yusha'u, A., Humphries, U. W. and Wangwongchai, A. (2026). dengue-diffusion-thai
 code for "Human diffusion and climate forcing in a dengue metapopulation model".
 https://github.com/adamu9981/dengue-diffusion-thailand
 ```
-
-
